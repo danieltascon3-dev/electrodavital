@@ -1,0 +1,269 @@
+/*cuerpo y contenedor padre*/
+body{
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e0e0e06b 0%, #ffffff 100%);
+    background-attachment: fixed;
+    color: #333;
+}
+/*titulo*/
+header{
+    text-align: center;
+    background-color: #222;
+    color: yellow;
+    padding: 10px;
+}
+nav ul{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    background-color: yellow;
+    padding: 0px 10px;
+    border-radius: 5px;    
+}
+
+/*contactos y buscar id*/
+#Contacto form {
+    display: flex;
+    flex-direction: column;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border: 2px solid orange;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+#Contacto button{
+    background-color: yellow; /* Mismo color que el menú */
+    color: #222;              /* Letras oscuras */
+    border: 2px solid #333;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;          /* Para que aparezca la manito al pasar el mouse */
+    box-shadow: 2px 2px 0px #333;
+    transition: all 0.3s;
+}
+
+#Contacto button:hover {
+    background-color: orange; /* Cambia de color cuando pasás el mouse */
+    transform: translateY(2px);
+}
+
+#Contacto input, #Contacto textarea {
+    padding: 10px; /* Esto hace que el texto no toque los bordes */
+    border: 1px solid #333;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    width: 100%;
+    box-sizing: border-box; /* Fundamental para que no se desarme el ancho */
+}
+
+/* Contenedor General */
+.contenedor-articulos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.contenedor-articulos img{
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+
+/* Tarjeta Individual */
+.tarjeta-producto {
+    background-color: #747070;
+    width: 280px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+    border-top: 1px solid #eee;
+}
+
+.tarjeta-producto:hover {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    transform: translateY(-5px);
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; /* Para que la foto del producto no se deforme */
+    background-color: #f9f9f9;
+    
+    margin: 0 auto;
+}
+
+
+
+.tarjeta-producto h3{
+    font-size: 1rem;
+    margin: 0 0 8px 0;
+    color: #333;
+}
+
+.tarjeta-producto .descripcion {
+    font-size: 0.85rem;
+    color: #666;
+    height: 40px; /* Para que todos midan lo mismo aunque el texto varíe */
+}
+
+.tarjeta-producto .precio {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #333;
+    margin: 15px 0;
+}
+
+/* Botón estilo ML */
+.boton-ver {
+    background-color: rgba(65, 137, 230, 0.15); /* Celeste suave */
+    color: yellow; /* Azul clásico de ML */
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+}
+
+.boton-ver:hover {
+    background-color: rgba(65, 137, 230, 0.25);
+}
+
+#Producto {
+    background-color: slategray;
+    color: yellow;
+    padding: 10px;
+}
+
+#Video {
+    background-color: #222;
+    color: yellow;
+    padding: 20px;
+    text-align: center;
+}
+
+.contenedor-video {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.contenedor-video iframe {
+    width: 100%;
+    height: 450px;
+}
+
+#Reseña {
+    background-color: grey;
+    color: yellow;
+}
+
+footer{
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #222;
+    color: yellow;
+    margin-top: 40px;
+}
+
+footer a {
+    color: yellow;
+    text-decoration: none;
+    font-weight: bold;
+}
+footer a:hover{
+    text-decoration: underline;
+}
+.contenedor-grid-reseñas {
+    display: grid;
+    /* Esto crea dos columnas iguales */
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px;
+    padding: 20px;
+}
+
+.tarjeta-reseña {
+    background-color: #fff;
+    color: #333;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 5px solid yellow;
+}
+
+
+
+
+
+
+/* Media Query: En celulares, que sea 1 sola columna */
+@media (max-width: 600px) {
+    .contenedor-grid-reseñas {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =============================================
+   MEDIA QUERIES (Diferentes Resoluciones)
+   ============================================= */
+
+/* Nivel 1: Tablets y Celulares Grandes (Menos de 768px) */
+@media (max-width: 768px) {
+    nav ul {
+        flex-wrap: wrap; /* Tu idea: permite que los botones bajen si no entran */
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .contenedor-articulos img {
+        width: 200px; /* Un tamaño intermedio para que no se vean gigantes */
+        height: auto;
+    }
+}
+
+/* Nivel 2: Celulares Chicos (Menos de 480px) */
+@media (max-width: 480px) {
+    .contenedor-grid-reseñas {
+        grid-template-columns: 1fr; /* Una sola columna para que se lea bien */
+    }
+
+    .contenedor-articulos img {
+        width: 100%; /* Tu idea: que la imagen ocupe todo el ancho del celu */
+        max-width: 280px; /* Pero con un límite para que no pierda calidad */
+    }
+
+    #Contacto form {
+        width: 95%; /* El formulario se estira para que sea fácil de completar */
+    }
+}
+.tarjeta-producto h3,
+.tarjeta-producto p,
+.tarjeta-producto .precio,
+.tarjeta-producto .boton-ver {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.tarjeta-producto h3 {
+    margin-top: 10px;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electrodavital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Electrodavital</h1>
+        <p>Casa de electricidad de Zapiola</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="">Inicio</a></li>
+            <li><a href="#Producto">Producto</a></li>
+            <li><a href="#Contacto">Contacto</a></li>
+            <li><a href="#Reseña">Reseña</a></li>
+            <li><a href="#Video">Algunos trabajos</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="Producto">
+            <h2>Materiales Electricos</h2>
+            <div class="contenedor-articulos">
+                <article class="tarjeta-producto">
+                    <img src="imagenes/shopping (1).webp" alt="llave termica">
+                    <h3>termica de 60 ampherios</h3>
+                    <p>Térmica Sica original. Seguridad garantizada para tu tablero.</p>
+                    <p class="precio">$15.500</p>
+                    <button class="boton-ver">Ver producto</button>
+                </article>
+                <article class="tarjeta-producto">
+                    <img src="imagenes/shopping.webp" alt="cable 2.5mm">
+                    <h3>cable 2.5mm</h3>
+                    <p>Cable unipolar de cobre. Alta conductividad, rollo de 100m.</p>
+                    <p class="precio">$42.000</p>
+                    <button class="boton-ver">Ver producto</button>
+                </article>
+                <article class="tarjeta-producto">
+                    <img src="imagenes/1718052696_RkxVS0UtMzAy.webp" alt="pinza amperometrica">
+                    <h3>pinza amperometrica</h3>
+                    <p>Medición precisa para trabajos profesionales de electricidad.</p>
+                    <p class="precio">$85.200</p>
+                    <button class="boton-ver">Ver producto</button>
+                </article>
+        </div>
+        </section>
+        <section id="Reseña">
+            <h2>Lo que dicen nuestros clientes</h2>
+                <div class="contenedor-grid-reseñas">
+                <div class="tarjeta-reseña">"Excelente servicio en Zapiola" - Juan Pérez</div>
+                <div class="tarjeta-reseña">"Materiales de primera" - Instalaciones RM</div>
+                <div class="tarjeta-reseña">"Muy buena atención" - Carlos G.</div>
+                <div class="tarjeta-reseña">"Rapidez y buen precio" - Electra S.A.</div>
+                </div>
+        </section>
+        <section id="Video">
+            <h2>Nuestro trabajo</h2>
+            <div class="contenedor-video">
+                <iframe 
+                    src="https://www.youtube.com/embed/gnb3gQ95Jwo"title="Instalaciones eléctricas" frameborder="0" allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+        
+        <section id="Contacto">
+            <h2>Contacto</h2>
+            <form action="https://formspree.io/f/mykojwbl" method="post">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" required>
+                <label for="email">correo electronico</label>
+                <input type="email" id="email" name="email" required>
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <h2>Direccion y Telefono</h2>
+        <p>Zapiola 813 Moreno Buenos Aires</p>
+        <p>Telefono: <a href="tel:1131784660">1131784660</a></p>
+    </footer>
+</body>
+</html>
