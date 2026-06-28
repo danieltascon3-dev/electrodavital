@@ -8,11 +8,15 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="description" content="Electrodavital - Casa de electrónica en Zapiola, Moreno. Productos electrónicos de calidad.">
+    <meta name="keywords" content="electrónica, productos electrónicos, Zapiola, Moreno">
+    <meta name="author" content="Electrodavital">
 </head>
 <body>
     <header>
         <h1>Electrodavital</h1>
-        <p>Casa de electricidad de Zapiola</p>
+        <p>Casa de electronica de Zapiola</p>
+        
     </header>
     <nav>
         <ul>
@@ -21,34 +25,24 @@
             <li><a href="#Contacto">Contacto</a></li>
             <li><a href="#Reseña">Reseña</a></li>
             <li><a href="#Video">Algunos trabajos</a></li>
+            <li><a href="#Carrito">Carrito</a></li>
         </ul>
     </nav>
     <main>
         <section id="Producto">
             <h2>Materiales Electricos</h2>
-            <div class="contenedor-articulos">
-                <article class="tarjeta-producto">
-                    <img src="imagenes/shopping (1).webp" alt="llave termica">
-                    <h3>termica de 60 ampherios</h3>
-                    <p>Térmica Sica original. Seguridad garantizada para tu tablero.</p>
-                    <p class="precio">$15.500</p>
-                    <button class="boton-ver">Ver producto</button>
-                </article>
-                <article class="tarjeta-producto">
-                    <img src="imagenes/shopping.webp" alt="cable 2.5mm">
-                    <h3>cable 2.5mm</h3>
-                    <p>Cable unipolar de cobre. Alta conductividad, rollo de 100m.</p>
-                    <p class="precio">$42.000</p>
-                    <button class="boton-ver">Ver producto</button>
-                </article>
-                <article class="tarjeta-producto">
-                    <img src="imagenes/1718052696_RkxVS0UtMzAy.webp" alt="pinza amperometrica">
-                    <h3>pinza amperometrica</h3>
-                    <p>Medición precisa para trabajos profesionales de electricidad.</p>
-                    <p class="precio">$85.200</p>
-                    <button class="boton-ver">Ver producto</button>
-                </article>
+            <div class="contenedor-articulos" id="contenedor-articulos">
+                
         </div>
+        </section>
+        <div id="mensaje-feedback" style="display:none; background-color:#222; color:yellow; text-align:center; padding:10px; font-weight:bold;">
+    ✓ Producto agregado al carrito
+</div>
+        <section id="Carrito">
+            <h2>Carrito de compras</h2>
+            <ul id="lista-carrito"></ul>
+            <p>Total: $<span id="total-carrito">0</span></p>
+            <button id="vaciar-carrito">Vaciar carrito</button>
         </section>
         <section id="Reseña">
             <h2>Lo que dicen nuestros clientes</h2>
@@ -68,24 +62,32 @@
             </div>
         </section>
         
-        <section id="Contacto">
-            <h2>Contacto</h2>
-            <form action="https://formspree.io/f/mykojwbl" method="post">
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" required>
-                <label for="email">correo electronico</label>
-                <input type="email" id="email" name="email" required>
-                <label for="mensaje">Mensaje:</label>
-                <textarea id="mensaje" name="mensaje" required></textarea>
+        
 
-                <button type="submit">Enviar</button>
-            </form>
-        </section>
+        <section id="Contacto">
+    <h2>Contacto</h2>
+    <form action="https://formspree.io/f/mykojwbl" method="post" id="formulario-contacto">
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+        <span id="error-nombre" style="color:red"></span>
+
+        <label for="email">correo electronico</label>
+        <input type="email" id="email" name="email">
+        <span id="error-email" style="color:red"></span>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje"></textarea>
+        <span id="error-mensaje" style="color:red"></span>
+
+        <button type="submit">Enviar</button>
+    </form>
+</section>
     </main>
     <footer>
         <h2>Direccion y Telefono</h2>
         <p>Zapiola 813 Moreno Buenos Aires</p>
         <p>Telefono: <a href="tel:1131784660">1131784660</a></p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
